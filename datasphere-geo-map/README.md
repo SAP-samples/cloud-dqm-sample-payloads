@@ -52,7 +52,7 @@ Create a View on top of the Addresses table
 ### Run the Python script to get the Geo Location data from SAP DQM microservices
 
 Run the Python script as described in the main README
-- https://github.wdf.sap.corp/dqmm/dqmm-dsp-python-sample/blob/main/README.md
+- https://github.com/SAP-samples/cloud-dqm-sample-payloads/blob/main/datasphere-python/README.md
 - python3 dqmm-dsp.py Addresses_View
 
 | Input Table | Output Table | Sample JSON |
@@ -151,5 +151,5 @@ Go to Story and create a new Story with GeoMap.
 
 ## Licensing
 
-Copyright (c) 2024 SAP SE or an SAP affiliate company and dqmm-dsp-python-sample contributors. Please see our [LICENSE](/LICENSE) for copyright and license information. Detailed information including third-party components and their licensing/copyright information is available via the REUSE tool (link to https://api.reuse.software/info/github.com/SAP-samples/cloud-dqm-sample-payloads).
+Copyright (c) 2024-2026 SAP SE or an SAP affiliate company and dqmm-dsp-python-sample contributors. Please see our [LICENSE](/LICENSE) for copyright and license information. Detailed information including third-party components and their licensing/copyright information is available via the REUSE tool (link to https://api.reuse.software/info/github.com/SAP-samples/cloud-dqm-sample-payloads).
 
